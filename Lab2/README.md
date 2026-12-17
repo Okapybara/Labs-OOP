@@ -16,4 +16,4 @@
 * TrainCar - Product - Интерфейс вагона. Определяет методы transport() и getCarName().
 * FreightCar, PassengerCar, RestaurantCar - Concrete Products - Реализации вагона с собственной логикой. 
 * TrainComposition - Creator - Абстрактный класс формирования поезда. Содержит логику planJourney() и фабричный метод createCar() с реализацией по умолчанию. 
-* DefaultTrainComposition, PassengerTrainFactory, RestaurantTrainFactory - Concrete Creators - Переопределяют фабричный метод для создания конкретного типа вагона.
+* FreightTrainComposition, PassengerTrainFactory, RestaurantTrainFactory - Concrete Creators - Переопределяют фабричный метод для создания конкретного типа вагона.
