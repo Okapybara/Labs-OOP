@@ -1,6 +1,6 @@
 package factory_method;
 
-import factory_method.impl.DefaultTrainComposition;
+import factory_method.impl.FreightTrainComposition;
 import factory_method.impl.PassengerTrainFactory;
 import factory_method.impl.RestaurantTrainFactory;
 
@@ -12,7 +12,7 @@ public class LocalMain {
     public static void main(String[] args) {
         // паттерн
         // грузовой поезд
-        TrainComposition defaultTrain = new DefaultTrainComposition();
+        TrainComposition defaultTrain = new FreightTrainComposition();
         defaultTrain.setTrainNumber("ГР-101");
         defaultTrain.setRoute("Москва — Санкт-Петербург");
         defaultTrain.planJourney();
@@ -75,7 +75,7 @@ public class LocalMain {
         // фабрики
         System.out.println("Демонстрация методов фабрик:");
 
-        DefaultTrainComposition cargoFactory = new DefaultTrainComposition();
+        FreightTrainComposition cargoFactory = new FreightTrainComposition();
         cargoFactory.setTrainNumber("ГР-500");
         cargoFactory.setCargoDestination("Склад №5");
         cargoFactory.setTotalCargoWeight(120.0);

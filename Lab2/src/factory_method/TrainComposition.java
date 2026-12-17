@@ -7,9 +7,7 @@ public abstract class TrainComposition {
     private String route; // маршрут
     private int carCount; // кол-во вагонов
 
-    public TrainCar createCar() {
-        return new FreightCar();
-    }
+    public abstract TrainCar createCar();
 
     public void planJourney() {
         System.out.println("Формирование поезда №" + trainNumber);

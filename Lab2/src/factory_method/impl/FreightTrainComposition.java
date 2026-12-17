@@ -1,11 +1,16 @@
 package factory_method.impl;
 
+import factory_method.TrainCar;
 import factory_method.TrainComposition;
 
-public class DefaultTrainComposition extends TrainComposition {
+public class FreightTrainComposition extends TrainComposition {
     private String cargoDestination; // пункт назначения груза
     private double totalCargoWeight; // общий вес груза
     private String driverName; // имя машиниста
+
+    public TrainCar createCar() {
+        return new FreightCar();
+    }
 
     // назначить машиниста
     public void assignDriver(String name) {
